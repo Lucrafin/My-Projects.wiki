@@ -1,3 +1,4 @@
+
 # Deploying cubes between dev-test-prod
 ## Synchronize Analysis Services Databases method
 ### Prerequisites
