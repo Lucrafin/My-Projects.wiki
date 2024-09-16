@@ -12,3 +12,8 @@ The Synchronize Wizard can be used to copy both data and metadata from a source 
 ## Deploy model solutions by using XMLA
 Use SQL Server Management Studio to generate an XMLA script of the metadata of an existing SQL Server Analysis Services database, and then run that script on another server to recreate the initial database. XMLA scripts are easily formed in SQL Server Management Studio by defining the deployment process, then codifying it and saving it in an XMLA script. Once you have the XMLA script in a saved file, you can easily run the script according to a schedule, or embed the script in an application that connects directly to an instance.
 
+You can use the generated XMLA script from an SQL Server Analysis Services database in many ways, including:
+* To maintain a backup script that allows you to recreate all the database objects and permissions.
+* To create or update database development code.
+* To create a test or development environment from an existing schema.
+
