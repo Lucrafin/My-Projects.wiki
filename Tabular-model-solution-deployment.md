@@ -10,4 +10,5 @@ The Synchronize Wizard can be used to copy both data and metadata from a source 
 * TCP port 2383 must be open on both servers
 * The server deployment mode must be identical on each server (Multidimensional/Power Pivot for SharePoint/Tabular)
 ## Deploy model solutions by using XMLA
+Use SQL Server Management Studio to generate an XMLA script of the metadata of an existing SQL Server Analysis Services database, and then run that script on another server to recreate the initial database. XMLA scripts are easily formed in SQL Server Management Studio by defining the deployment process, then codifying it and saving it in an XMLA script. Once you have the XMLA script in a saved file, you can easily run the script according to a schedule, or embed the script in an application that connects directly to an instance.
 
