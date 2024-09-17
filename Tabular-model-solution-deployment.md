@@ -4,6 +4,7 @@
 The Deploy command provides a simple and intuitive method to deploy a tabular model project from the Visual Studio authoring environment.
 
 Caution: This method should not be used to deploy to production servers. Using this method can overwrite certain properties in an already deployed, existing model; for example, when using scripts or SQL Server Management Studio (SSMS) to modify properties.
+[MS Learn Deploy a tabular model from Visual Studio](https://learn.microsoft.com/en-us/analysis-services/deployment/deploy-from-visual-studio-tabular?view=asallproducts-allversions)
 ## 2. Synchronize Analysis Services Databases
 For SQL Server Analysis Services, use the Synchronize Database Wizard to synchronize the metadata and data between any two databases.
 The Synchronize Wizard can be used to copy both data and metadata from a source server to a destination server. If the destination server does not have a copy of the database that you want to deploy, a new database is copied to the destination server. If the destination server already has a copy of the same database, the database on the destination server is updated to use the metadata and data of the source database.
