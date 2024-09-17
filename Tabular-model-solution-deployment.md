@@ -4,6 +4,7 @@
 The Deploy command provides a simple and intuitive method to deploy a tabular model project from the Visual Studio authoring environment.
 
 Caution: This method should not be used to deploy to production servers. Using this method can overwrite certain properties in an already deployed, existing model; for example, when using scripts or SQL Server Management Studio (SSMS) to modify properties.
+
 [MS Learn Deploy a tabular model from Visual Studio](https://learn.microsoft.com/en-us/analysis-services/deployment/deploy-from-visual-studio-tabular?view=asallproducts-allversions)
 ## 2. Synchronize Analysis Services Databases
 For SQL Server Analysis Services, use the Synchronize Database Wizard to synchronize the metadata and data between any two databases.
