@@ -20,8 +20,7 @@ _[MS Learn Tenant management](https://learn.microsoft.com/en-us/microsoft-365/so
 
 _A Microsoft tenant is closely tied to a domain name, acting as a centralized hub for your assets, including subscriptions, licenses, users, and domains. It represents a logical mapping of your organization’s structure. While SaaS offerings like the Power platform, Dynamics 365, and Microsoft 365 are regionally housed within tenants, PaaS and IaaS services like Azure offer more flexibility, allowing deployment in any Azure data center worldwide._
 
-#Capacity
-
+# Capacity
 A Microsoft Fabric capacity resides on a tenant. Each capacity that sits under a specific tenant is a distinct pool of resources allocated to Microsoft Fabric. The size of the capacity determines the amount of computation power available.
 
 Your capacity allows you to:
