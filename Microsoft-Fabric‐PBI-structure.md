@@ -6,4 +6,5 @@ Your Microsoft 365 tenant also includes a Microsoft Entra tenant, which is a ded
 
 [MS Learn Tenant management](https://learn.microsoft.com/en-us/microsoft-365/solutions/tenant-management-overview?view=o365-worldwide)
 
+
 A Microsoft tenant is closely tied to a domain name, acting as a centralized hub for your assets, including subscriptions, licenses, users, and domains. It represents a logical mapping of your organization’s structure. While SaaS offerings like the Power platform, Dynamics 365, and Microsoft 365 are regionally housed within tenants, PaaS and IaaS services like Azure offer more flexibility, allowing deployment in any Azure data center worldwide.
