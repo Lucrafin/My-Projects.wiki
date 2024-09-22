@@ -28,3 +28,8 @@ Your capacity allows you to:
 * Use all the Microsoft Fabric features licensed by capacity
 * Create Microsoft Fabric items and connect to other Microsoft Fabric items
 * Save your items to a workspace and share them with a user that has an appropriate license
+
+# Workspace
+[Workspaces](https://learn.microsoft.com/en-us/fabric/get-started/workspaces) reside within capacities and are used as containers for Microsoft Fabric items. Each Microsoft Fabric user has a personal workspace known as My Workspace. More workspaces can be created to enable collaboration.
+
+Each Microsoft Entra tenant that has Fabric deployed to it, has a shared capacity that hosts all the My Workspaces and the workspaces with Pro or Premium Per User license mode. By default, workspaces are created in your tenant's shared capacity. When your tenant has other capacities, workspaces - including My Workspaces - can be assigned to any capacity in your tenant.
