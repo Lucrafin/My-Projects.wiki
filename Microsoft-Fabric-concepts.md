@@ -28,3 +28,4 @@ Your capacity allows you to:
 * Use all the Microsoft Fabric features licensed by capacity
 
 * Create Microsoft Fabric items and connect to other Microsoft Fabric items
+* Save your items to a workspace and share them with a user that has an appropriate license
