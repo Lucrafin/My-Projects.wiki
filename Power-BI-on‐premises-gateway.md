@@ -31,6 +31,8 @@ Recommended:
 * A 64-bit version of Windows Server 2012 R2 or later
 * Solid-state drive (SSD) storage for spooling.
 
+Ports that need to be open for the gateway are all outbound ports: TCP 443 (default), 5671, 5672, 9350, thru 9354. The gateway does not require inbound ports.
+
 ## Types of gateways
 
 There are three different types of gateways, each for a different scenario:
