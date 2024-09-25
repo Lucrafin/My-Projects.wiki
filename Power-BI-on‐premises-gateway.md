@@ -2,4 +2,4 @@ The on-premises data gateway acts as a bridge to provide quick and secure data t
 
 Gateway is an application that can be installed on any server in the local domain. The gateway is responsible for creating the connection and passing data through.
 
-![Gateway architecture](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdatascient![Gateway architecture](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdatascientest.com%2Fen%2Fpower-bi-gateway-what-is-it-how-do-i-use-it&psig=AOvVaw28wUukWOdencbJjWdKQkuU&ust=1727331756063000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLCOyam73YgDFQAAAAAdAAAAABAE)est.com%2Fen%2Fpower-bi-gateway-what-is-it-how-do-i-use-it&psig=AOvVaw28wUukWOdencbJjWdKQkuU&ust=1727331756063000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLCOyam73YgDFQAAAAAdAAAAABAE)
+![Gateway](https://datascientest.com/wp-content/uploads/2022/09/data-gateway-fonctionnement.png)
