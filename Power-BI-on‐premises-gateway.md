@@ -15,6 +15,22 @@ Gateway is an application that can be installed on any server in the local domai
 
 ![Gateway execution flow](https://i0.wp.com/radacad.com/wp-content/uploads/2017/12/2017-12-13_14h28_29.png?w=733&ssl=1)
 
+## Requirements
+
+Minimum:
+
+* .NET Framework 4.7.2 (Gateway release December 2020 and earlier)
+* .NET Framework 4.8 (Gateway release February 2021 and later)
+* A 64-bit version of Windows 8 or a 64-bit version of Windows Server 2012 R2 with [current TLS 1.2 and cipher suites](https://learn.microsoft.com/en-us/power-platform/admin/onpremises-server-cipher-tls-requirements)
+* 4-GB disk space for [performance monitoring](https://learn.microsoft.com/en-us/data-integration/gateway/service-gateway-performance#gateway-performance-monitoring-public-preview) logs (in the default configuration)
+
+Recommended:
+
+* An 8-core CPU
+* 8 GB of memory
+* A 64-bit version of Windows Server 2012 R2 or later
+* Solid-state drive (SSD) storage for spooling.
+
 ## Types of gateways
 
 There are three different types of gateways, each for a different scenario:
