@@ -14,6 +14,9 @@ There are three different types of gateways, each for a different scenario:
 
 * Virtual network data gateway: Allows multiple users to connect to multiple data sources secured using virtual networks. No installation is required because it's a Microsoft managed service. This gateway is well suited to complex scenarios in which multiple people access multiple data sources.
 
+### On-premises data gateway (standard mode)
 
+An [on-premises data gateway (standard mode)](https://learn.microsoft.com/en-us/power-bi/connect-data/service-gateway-onprem-indepth) allows multiple users to connect to data sources that through a single shared gateway. Typically, you centrally install and manage standard mode gateways on an always-on VM. With a standard mode gateway, you can connect to data from multiple services, such as Fabric, Power BI, and other Power Platform services.
 
+![Data gateway standard mode](https://learn.microsoft.com/en-us/power-bi/guidance/media/powerbi-implementation-planning-data-gateways/standard-mode-gateway.svg)
 
