@@ -45,26 +45,7 @@ We recommend that you allow the "*.servicebus.windows.net" Domain Name System (D
 
 Alternatively, you allow the IP addresses for your data region in your firewall. Use the JSON files listed below, which are updated weekly.
 
-<html>
-<body>
-<!--StartFragment-->
-Public Cloud Domain names | Outbound ports | Description
--- | -- | --
-*.download.microsoft.com | 80 | Used to download the installer. The gateway app also uses this domain to check the version and gateway region.
-*.powerbi.com | 443 | Used to identify the relevant Power BI cluster.
-*.analysis.windows.net | 443 | Used to identify the relevant Power BI cluster.
-*.login.windows.net, login.live.com, aadcdn.msauth.net, login.microsoftonline.com, *.microsoftonline-p.com | 443 | Used to authenticate the gateway app for Microsoft Entra ID and OAuth2. Note that additional URLs could be required as part of the Microsoft Entra ID sign in process that can be unique to a tenant.
-*.servicebus.windows.net | 5671-5672 | Used for Advanced Message Queuing Protocol (AMQP).
-*.servicebus.windows.net | 443 and 9350-9354 | Listens on Azure Relay over TCP. Port 443 is required to get Azure Access Control tokens.
-*.msftncsi.com | 80 | Used to test internet connectivity if the Power BI service can't reach the gateway.
-*.dc.services.visualstudio.com | 443 | Used by AppInsights to collect telemetry.
-*.frontend.clouddatahub.net | 443 | Required for Fabric Pipeline execution.
-*.datawarehouse.pbidedicated.windows.net | 1433 | Old endpoint used by Dataflow Gen2 to connect to the staging lakehouse. Learn more
-*.datawarehouse.fabric.microsoft.com | 1433 | New endpoint used by Dataflow Gen2 to connect to the staging lakehouse. Learn more
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## Types of gateways
 
