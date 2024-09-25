@@ -2,6 +2,15 @@ The on-premises data gateway acts as a bridge to provide quick and secure data t
 
 Gateway is an application that can be installed on any server in the local domain. The gateway is responsible for creating the connection and passing data through.
 
+## The flow of execution for the Power BI gateway
+1. Gateway installed on a machine in the on-premises domain. During this installation, credentials are stored in local and Power BI services.
+1. Credentials entered for the data source in Power BI are encrypted and then stored in the cloud. Only the gateway can decrypt the credentials.
+1. Power BI service kicks off a dataset refresh; this happens through a Scheduler service in Power BI.
+1. Data Movement Service analyses the query and pushes it to the appropriate service bus instance.
+1. There is a queue of requests on the service bus. Gateway pulls the bus for pending requests.
+1. Gateway gets the query and executes it on the data source.
+1. After getting the result, the gateway pushes that back to Power BI.
+
 ![Gateway architecture](https://datascientest.com/wp-content/uploads/2022/09/data-gateway-fonctionnement.png)
 
 ## Types of gateways
