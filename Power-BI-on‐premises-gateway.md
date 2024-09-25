@@ -12,5 +12,5 @@ There are three different types of gateways, each for a different scenario:
 * Virtual network data gateway: Allows multiple users to connect to multiple data sources secured using virtual networks. No installation is required because it's a Microsoft managed service. This gateway is well suited to complex scenarios in which multiple people access multiple data sources.
 
 
-![Gateway](https://datascientest.com/wp-content/uploads/2022/09/data-gateway-fonctionnement.png)
+![Gateway architecture](https://datascientest.com/wp-content/uploads/2022/09/data-gateway-fonctionnement.png)
 
